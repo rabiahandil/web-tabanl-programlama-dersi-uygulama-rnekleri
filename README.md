@@ -1,11 +1,47 @@
-<div align="center">
+# 📝 Not Aklımda
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Firestore tabanlı, gerçek zamanlı çalışan, lacivert & beyaz çizgi roman temalı kişisel not uygulaması.
+**Web Tabanlı Programlama** dersi uygulama örneği olarak geliştirilmiştir.
 
-  <h1>Built with AI Studio</h2>
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## ✨ Özellikler
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- Not oluşturma, düzenleme ve silme
+- Klasörlere ayırma ve notları klasörler arasında sürükle-bırak ile taşıma
+- Favori notlar ve renk etiketleri
+- Notlarda arama
+- Firestore ile gerçek zamanlı kayıt
+- Gemini ile not özetleme ve anahtar kelime çıkarma
 
-</div>
+## 📁 Proje Yapısı
+
+```
+├── App.tsx                 # Ana uygulama
+├── components/
+│   ├── Sidebar.tsx         # Klasör menüsü
+│   ├── NoteCard.tsx        # Not kartı
+│   └── NoteEditor.tsx      # Not düzenleyici + AI özet
+├── services/
+│   ├── storageService.ts   # Firestore işlemleri
+│   └── geminiService.ts    # Gemini özetleme
+├── types.ts
+└── constants.tsx
+```
+
+## 🚀 Çalıştırma
+
+**Gereksinim:** Node.js 18+
+
+```bash
+npm install
+cp .env.example .env.local   # GEMINI_API_KEY değerini kendi anahtarınla doldur
+npm run dev
+```
+
+## 👩‍💻 Geliştiren
+
+**Rabia Handil** · Bitlis Eren Üniversitesi, Bilgisayar Mühendisliği

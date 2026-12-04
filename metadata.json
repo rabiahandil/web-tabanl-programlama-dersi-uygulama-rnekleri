@@ -1,0 +1,7 @@
+{
+  "name": "Not Aklımda - Lacivert & Beyaz",
+  "description": "Firestore tabanlı, gerçek zamanlı, eğlenceli çizgi roman tarzı kişisel not uygulaması.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
